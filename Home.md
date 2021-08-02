@@ -27,4 +27,5 @@ A játékos nagyon sok interakcióra képes a játékkal: <br>
 16. Kilépés a játékból <br>
 <br>
 <b>INSANE SPEEDRUN 2K20</b> :100: :scream: :muscle: :hu: :<br>
+<video src="uploads/82a21ed5b6294e3df6a2d060acdd0478/speedrun.mp4" width="320" height="200" controls preload></video>
 ![speedrun](uploads/82a21ed5b6294e3df6a2d060acdd0478/speedrun.mp4) <br>
