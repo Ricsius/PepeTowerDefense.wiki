@@ -1,8 +1,8 @@
 ***PepeTD***<br>
 UML: [:frog:](UML) <br>
 Felhasználói felület: [:frog:](Felhasznaloi-feluleti-terv) <br>
-Use case: [:frog:](Use case) <br>
-Felhasználói történetek: [:frog:](Felhasználói Történetek) <br>
+Use case: [:frog:](Use-case) <br>
+Felhasználói történetek: [:frog:](Felhasznaloi-Tortenetek) <br>
 Guide: [:frog:](Guide) <br>
 <br>
 (Ezekre nem kell figyelni)<br>
